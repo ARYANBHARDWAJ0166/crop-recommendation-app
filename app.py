@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import pandas as pd
 from difflib import get_close_matches
-import speech_recognition as sr
+
 
 # -------------------------------
 # 1. Jharkhand Soil & Crop Dataset
@@ -221,5 +221,6 @@ if district:
             tooltip={"text": "📍 {district}"}
         )
     )
+
 
 
